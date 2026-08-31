@@ -1,2 +1,5 @@
-# Meu-primeiro-projeto-
-Estou aprendendo a fazer meu primeiro projeto
+Maria Luiza Alves Marcondes
+
+2 Ano de Desenvolvimento de Sistemas 
+
+Estou aprendendo sobre codigo VScode 
